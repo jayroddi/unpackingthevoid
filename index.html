@@ -6,6 +6,13 @@
 <meta name="color-scheme" content="light dark">
 <title>unpacking the void</title>
 <style>
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 300;
+  font-display: block;
+  src: url("data:font/woff2;base64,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") format("woff2");
+}
 /* ---------- tokens (same as the homepage preview) ---------- */
 :root {
   color-scheme: light dark;
@@ -101,6 +108,37 @@ h1, h2, p { margin: 0; }
 }
 .video iframe { display: block; width: 100%; height: 100%; border: 0; }
 
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 8px;
+  font-family: "Barlow Condensed", var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+.countdown .unit { display: flex; flex-direction: column; align-items: center; }
+.countdown .sep {
+  font-size: clamp(40px, 6.5vw, 68px);
+  line-height: 1;
+  font-weight: 300;
+  letter-spacing: -0.06em;
+  color: var(--muted);
+  padding-top: clamp(8px, 1.2vw, 14px);
+}
+.countdown .num {
+  font-size: clamp(56px, 9vw, 96px);
+  line-height: 0.9;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+.countdown .label {
+  margin-top: 10px;
+  font: 600 12px/1 var(--sans);
+  letter-spacing: 0.08em;
+  color: var(--teal);
+}
+
 /* ---------- mobile ---------- */
 @media (max-width: 860px) {
   :root { --gutter: 20px; }
@@ -119,7 +157,15 @@ h1, h2, p { margin: 0; }
 </header>
 
 <main class="soon">
-  <h2>coming soon</h2>
+  <h2 class="countdown" id="countdown" aria-label="countdown to january 1">
+    <span class="unit"><span class="num" data-unit="days">00</span><span class="label">days</span></span>
+    <span class="sep" aria-hidden="true">//</span>
+    <span class="unit"><span class="num" data-unit="hours">00</span><span class="label">hours</span></span>
+    <span class="sep" aria-hidden="true">//</span>
+    <span class="unit"><span class="num" data-unit="minutes">00</span><span class="label">minutes</span></span>
+    <span class="sep" aria-hidden="true">//</span>
+    <span class="unit"><span class="num" data-unit="seconds">00</span><span class="label">seconds</span></span>
+  </h2>
   <figure class="quote">
     <blockquote>“I used to write to be read; now I write to understand.”</blockquote>
     <figcaption><cite>Mikael Cho</cite></figcaption>
@@ -130,5 +176,28 @@ h1, h2, p { margin: 0; }
   </div>
 </main>
 
+
+<script>
+(() => {
+  const target = Date.parse("2027-01-01T00:00:00-06:00");
+  const root = document.getElementById("countdown");
+  const nums = Object.fromEntries([...root.querySelectorAll("[data-unit]")].map((el) => [el.dataset.unit, el]));
+  const pad = (n) => String(n).padStart(2, "0");
+  const tick = () => {
+    let left = Math.max(0, target - Date.now());
+    const days = Math.floor(left / 86400000); left -= days * 86400000;
+    const hours = Math.floor(left / 3600000); left -= hours * 3600000;
+    const minutes = Math.floor(left / 60000); left -= minutes * 60000;
+    const seconds = Math.floor(left / 1000);
+    nums.days.textContent = pad(days);
+    nums.hours.textContent = pad(hours);
+    nums.minutes.textContent = pad(minutes);
+    nums.seconds.textContent = pad(seconds);
+    if (target - Date.now() <= 0) clearInterval(timer);
+  };
+  tick();
+  const timer = setInterval(tick, 1000);
+})();
+</script>
 </body>
 </html>
